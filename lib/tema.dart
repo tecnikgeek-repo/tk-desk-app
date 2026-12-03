@@ -26,6 +26,8 @@ const configDesk = ConfigTk(
   accento: accento,
   accentoScuro: accentoScuro,
   simbolo: simboloDesk,
+  logoOriginale: logoIcona,
+  avvioColorato: true,
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/1uh07ixekeq6rnarm9kex/tkdesk-version.json?rlkey=bvfmm4ilyzoeba16hqux1wtfe',
   altrove: ("C'è anche per Windows e Mac", 'https://pietrodefilippis.it/software/'),
