@@ -30,7 +30,7 @@ const configDesk = ConfigTk(
   avvioColorato: true,
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/1uh07ixekeq6rnarm9kex/tkdesk-version.json?rlkey=bvfmm4ilyzoeba16hqux1wtfe',
-  altrove: ("C'è anche per Windows e Mac", 'https://pietrodefilippis.it/software/'),
+  altrove: ("C'è anche per Windows, Mac e Linux", 'https://pietrodefilippis.it/software/'),
 );
 
 /// Frasi di tk-desk nel benvenuto (sopra la riga sulla privacy): l'avviso antitruffa come nel programma per
