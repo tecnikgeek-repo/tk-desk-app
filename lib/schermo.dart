@@ -59,6 +59,7 @@ class _SchermataSessioneState extends State<SchermataSessione> {
   void initState() {
     super.initState();
     WakelockPlus.enable();
+    schermoInteroSi();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     SystemChrome.setPreferredOrientations(DeviceOrientation.values);
     s.addListener(_cambiato);
@@ -105,6 +106,7 @@ class _SchermataSessioneState extends State<SchermataSessione> {
     s.termina();
     s.dispose();
     WakelockPlus.disable();
+    schermoInteroNo();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
     _campo.dispose();
